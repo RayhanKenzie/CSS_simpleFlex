@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.parent1 {
+    background-color: aqua;
+    display: flex;
+    flex-direction: row;
+    justify-content: normal;
+    margin: 20px;
+    padding: 20px;
+}
+
+.parent2 {
+    background-color: maroon;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 20px;
+    padding: 20px;
+}
+
+.child1 {
+    background-color: blueviolet;
+    height: 100px;
+    width: 100px;
+    border: 1px solid black;
+    margin: 0px 25px 0px 0px;
+}
+
+.child2 {
+    background-color: blue;
+    height: 100px;
+    width: 100px;
+    border: 1px solid black;
+    margin: 0px 25px 0px 0px;
+}
+
+.child3 {
+    background-color: green;
+    height: 100px;
+    width: 100px;
+    border: 1px solid black;
+}
+
+p {
+    text-align: center;
+    padding: 20px;
+}
